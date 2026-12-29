@@ -1,0 +1,12 @@
+{
+ "mse": 0.00010149092850042507,
+ "psnr": 40.854225158691406,
+ "ssim": 0.9962648749351501,
+ "epoch": 50,
+ "test_acc": 89.68,
+ "attack_model": "res_normN4C64",
+ "target_client": 0,
+ "num_victim": 1000,
+ "num_aux": 10000,
+ "attack_epochs": 50
+}
