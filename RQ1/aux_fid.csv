@@ -1,0 +1,6 @@
+aux_set,n,fid
+client1 (same distribution; floor),10000,5.1623
+cifar10_test,10000,5.2263
+cifar100_test,10000,38.0447
+stl10_unlabeled_32,10000,22.2769
+cinic10_imagenet,10000,14.2296
