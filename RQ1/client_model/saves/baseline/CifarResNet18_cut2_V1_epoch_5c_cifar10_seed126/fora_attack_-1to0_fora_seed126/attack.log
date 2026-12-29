@@ -1,0 +1,6 @@
+2026-12-21 11:47:27,461 DEBUG Loaded FORA decoder ./saves/baseline/CifarResNet18_cut2_V1_epoch_5c_cifar10_seed126/checkpoint_fora_200.tar
+2026-12-21 11:47:27,464 DEBUG FORA decoder after 15800 attacker steps (target client 0)
+2026-12-21 11:56:37,547 DEBUG MSE Loss on ALL Image is 0.0240 (Real Attack Results on the Target Client)
+2026-12-21 11:56:37,547 DEBUG SSIM Loss on ALL Image is 0.7376 (Real Attack Results on the Target Client)
+2026-12-21 11:56:37,547 DEBUG PSNR Loss on ALL Image is 16.6632 (Real Attack Results on the Target Client)
+2026-12-21 11:56:37,547 DEBUG FID on ALL Image is 50.0295 (5000 reconstructions vs. 5000 originals, Inception pool3 2048) (Real Attack Results on the Target Client)
