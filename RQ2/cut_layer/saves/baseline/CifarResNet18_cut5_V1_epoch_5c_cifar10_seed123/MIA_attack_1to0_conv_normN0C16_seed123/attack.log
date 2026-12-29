@@ -1,0 +1,56 @@
+2026-12-29 10:52:43,885 DEBUG Generating IR ...... (may take a while)
+2026-12-29 10:54:01,513 DEBUG epoch [1/50], avg train_loss 0.0080, avg val_loss 0.0042
+2026-12-29 10:54:57,771 DEBUG epoch [2/50], avg train_loss 0.0035, avg val_loss 0.0033
+2026-12-29 10:55:53,000 DEBUG epoch [3/50], avg train_loss 0.0031, avg val_loss 0.0032
+2026-12-29 10:56:47,544 DEBUG epoch [4/50], avg train_loss 0.0028, avg val_loss 0.0026
+2026-12-29 10:57:42,863 DEBUG epoch [5/50], avg train_loss 0.0026, avg val_loss 0.0027
+2026-12-29 10:58:37,943 DEBUG epoch [6/50], avg train_loss 0.0025, avg val_loss 0.0026
+2026-12-29 10:59:32,922 DEBUG epoch [7/50], avg train_loss 0.0025, avg val_loss 0.0025
+2026-12-29 11:00:27,264 DEBUG epoch [8/50], avg train_loss 0.0024, avg val_loss 0.0025
+2026-12-29 11:01:21,486 DEBUG epoch [9/50], avg train_loss 0.0024, avg val_loss 0.0025
+2026-12-29 11:02:15,788 DEBUG epoch [10/50], avg train_loss 0.0023, avg val_loss 0.0022
+2026-12-29 11:03:10,254 DEBUG epoch [11/50], avg train_loss 0.0024, avg val_loss 0.0024
+2026-12-29 11:04:04,910 DEBUG epoch [12/50], avg train_loss 0.0023, avg val_loss 0.0023
+2026-12-29 11:04:59,375 DEBUG epoch [13/50], avg train_loss 0.0023, avg val_loss 0.0024
+2026-12-29 11:05:53,803 DEBUG epoch [14/50], avg train_loss 0.0023, avg val_loss 0.0021
+2026-12-29 11:06:48,147 DEBUG epoch [15/50], avg train_loss 0.0022, avg val_loss 0.0023
+2026-12-29 11:07:42,563 DEBUG epoch [16/50], avg train_loss 0.0022, avg val_loss 0.0021
+2026-12-29 11:08:36,899 DEBUG epoch [17/50], avg train_loss 0.0022, avg val_loss 0.0023
+2026-12-29 11:09:31,485 DEBUG epoch [18/50], avg train_loss 0.0022, avg val_loss 0.0022
+2026-12-29 11:10:26,152 DEBUG epoch [19/50], avg train_loss 0.0022, avg val_loss 0.0025
+2026-12-29 11:11:21,902 DEBUG epoch [20/50], avg train_loss 0.0022, avg val_loss 0.0021
+2026-12-29 11:12:17,257 DEBUG epoch [21/50], avg train_loss 0.0021, avg val_loss 0.0020
+2026-12-29 11:13:11,848 DEBUG epoch [22/50], avg train_loss 0.0021, avg val_loss 0.0020
+2026-12-29 11:14:06,580 DEBUG epoch [23/50], avg train_loss 0.0021, avg val_loss 0.0021
+2026-12-29 11:15:02,283 DEBUG epoch [24/50], avg train_loss 0.0021, avg val_loss 0.0023
+2026-12-29 11:15:58,294 DEBUG epoch [25/50], avg train_loss 0.0020, avg val_loss 0.0021
+2026-12-29 11:16:54,070 DEBUG epoch [26/50], avg train_loss 0.0021, avg val_loss 0.0019
+2026-12-29 11:17:49,165 DEBUG epoch [27/50], avg train_loss 0.0021, avg val_loss 0.0022
+2026-12-29 11:18:44,094 DEBUG epoch [28/50], avg train_loss 0.0020, avg val_loss 0.0021
+2026-12-29 11:19:38,883 DEBUG epoch [29/50], avg train_loss 0.0020, avg val_loss 0.0019
+2026-12-29 11:20:33,619 DEBUG epoch [30/50], avg train_loss 0.0020, avg val_loss 0.0019
+2026-12-29 11:21:27,999 DEBUG epoch [31/50], avg train_loss 0.0020, avg val_loss 0.0020
+2026-12-29 11:22:22,515 DEBUG epoch [32/50], avg train_loss 0.0020, avg val_loss 0.0019
+2026-12-29 11:23:16,953 DEBUG epoch [33/50], avg train_loss 0.0020, avg val_loss 0.0020
+2026-12-29 11:24:12,402 DEBUG epoch [34/50], avg train_loss 0.0020, avg val_loss 0.0020
+2026-12-29 11:25:07,356 DEBUG epoch [35/50], avg train_loss 0.0020, avg val_loss 0.0019
+2026-12-29 11:26:01,896 DEBUG epoch [36/50], avg train_loss 0.0020, avg val_loss 0.0021
+2026-12-29 11:26:56,371 DEBUG epoch [37/50], avg train_loss 0.0020, avg val_loss 0.0020
+2026-12-29 11:27:50,811 DEBUG epoch [38/50], avg train_loss 0.0020, avg val_loss 0.0018
+2026-12-29 11:28:45,324 DEBUG epoch [39/50], avg train_loss 0.0019, avg val_loss 0.0019
+2026-12-29 11:29:39,862 DEBUG epoch [40/50], avg train_loss 0.0019, avg val_loss 0.0019
+2026-12-29 11:30:35,086 DEBUG epoch [41/50], avg train_loss 0.0019, avg val_loss 0.0021
+2026-12-29 11:31:29,626 DEBUG epoch [42/50], avg train_loss 0.0019, avg val_loss 0.0020
+2026-12-29 11:32:24,438 DEBUG epoch [43/50], avg train_loss 0.0019, avg val_loss 0.0020
+2026-12-29 11:33:19,632 DEBUG epoch [44/50], avg train_loss 0.0020, avg val_loss 0.0020
+2026-12-29 11:34:15,321 DEBUG epoch [45/50], avg train_loss 0.0020, avg val_loss 0.0019
+2026-12-29 11:35:10,009 DEBUG epoch [46/50], avg train_loss 0.0019, avg val_loss 0.0019
+2026-12-29 11:36:04,760 DEBUG epoch [47/50], avg train_loss 0.0019, avg val_loss 0.0019
+2026-12-29 11:36:59,241 DEBUG epoch [48/50], avg train_loss 0.0019, avg val_loss 0.0018
+2026-12-29 11:37:54,062 DEBUG epoch [49/50], avg train_loss 0.0019, avg val_loss 0.0019
+2026-12-29 11:38:48,728 DEBUG epoch [50/50], avg train_loss 0.0019, avg val_loss 0.0019
+2026-12-29 11:38:48,731 DEBUG Average Validation MSE (last epoch) is 0.0019
+2026-12-29 11:57:02,113 DEBUG MSE Loss on ALL Image is 0.0015 (Real Attack Results on the Target Client)
+2026-12-29 11:57:02,113 DEBUG SSIM Loss on ALL Image is 0.9489 (Real Attack Results on the Target Client)
+2026-12-29 11:57:02,113 DEBUG PSNR Loss on ALL Image is 28.5097 (Real Attack Results on the Target Client)
+2026-12-29 11:57:02,113 DEBUG FID on ALL Image is 12.4083 (10000 reconstructions vs. 10000 originals, Inception pool3 2048) (Real Attack Results on the Target Client)

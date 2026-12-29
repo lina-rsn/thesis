@@ -1,0 +1,27 @@
+2026-12-29 15:37:39,813 DEBUG Generating IR ...... (may take a while)
+2026-12-29 15:39:00,316 DEBUG epoch [1/50], avg train_loss 0.0078, avg val_loss 0.0038
+2026-12-29 15:39:57,915 DEBUG epoch [2/50], avg train_loss 0.0032, avg val_loss 0.0027
+2026-12-29 15:40:54,501 DEBUG epoch [3/50], avg train_loss 0.0027, avg val_loss 0.0025
+2026-12-29 15:41:51,788 DEBUG epoch [4/50], avg train_loss 0.0024, avg val_loss 0.0025
+2026-12-29 15:42:50,318 DEBUG epoch [5/50], avg train_loss 0.0024, avg val_loss 0.0022
+2026-12-29 15:43:47,352 DEBUG epoch [6/50], avg train_loss 0.0022, avg val_loss 0.0025
+2026-12-29 15:44:44,627 DEBUG epoch [7/50], avg train_loss 0.0022, avg val_loss 0.0021
+2026-12-29 15:45:41,599 DEBUG epoch [8/50], avg train_loss 0.0022, avg val_loss 0.0022
+2026-12-29 15:46:38,758 DEBUG epoch [9/50], avg train_loss 0.0021, avg val_loss 0.0020
+2026-12-29 15:47:39,955 DEBUG epoch [10/50], avg train_loss 0.0021, avg val_loss 0.0025
+2026-12-29 15:48:38,276 DEBUG epoch [11/50], avg train_loss 0.0020, avg val_loss 0.0020
+2026-12-29 15:49:35,821 DEBUG epoch [12/50], avg train_loss 0.0020, avg val_loss 0.0021
+2026-12-29 15:50:32,824 DEBUG epoch [13/50], avg train_loss 0.0019, avg val_loss 0.0020
+2026-12-29 15:51:29,555 DEBUG epoch [14/50], avg train_loss 0.0020, avg val_loss 0.0019
+2026-12-29 15:52:26,919 DEBUG epoch [15/50], avg train_loss 0.0019, avg val_loss 0.0018
+2026-12-29 15:53:23,943 DEBUG epoch [16/50], avg train_loss 0.0019, avg val_loss 0.0020
+2026-12-29 15:54:20,892 DEBUG epoch [17/50], avg train_loss 0.0020, avg val_loss 0.0022
+2026-12-29 15:55:18,023 DEBUG epoch [18/50], avg train_loss 0.0019, avg val_loss 0.0018
+2026-12-29 15:56:14,943 DEBUG epoch [19/50], avg train_loss 0.0019, avg val_loss 0.0018
+2026-12-29 15:57:11,774 DEBUG epoch [20/50], avg train_loss 0.0018, avg val_loss 0.0019
+2026-12-29 15:58:08,549 DEBUG epoch [21/50], avg train_loss 0.0018, avg val_loss 0.0021
+2026-12-29 15:59:05,352 DEBUG epoch [22/50], avg train_loss 0.0019, avg val_loss 0.0020
+2026-12-29 16:00:02,187 DEBUG epoch [23/50], avg train_loss 0.0018, avg val_loss 0.0019
+2026-12-29 16:00:59,043 DEBUG epoch [24/50], avg train_loss 0.0018, avg val_loss 0.0016
+2026-12-29 16:01:56,006 DEBUG epoch [25/50], avg train_loss 0.0018, avg val_loss 0.0018
+2026-12-29 16:02:52,834 DEBUG epoch [26/50], avg train_loss 0.0018, avg val_loss 0.0017

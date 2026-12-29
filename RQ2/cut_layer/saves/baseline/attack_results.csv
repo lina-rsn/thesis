@@ -1,0 +1,2 @@
+timestamp,run,checkpoint,test_acc,attack_scheme,decoder,decoder_label,seed,collude_client,target_client,attack_epochs,optimizer,lr,loss_type,mse,ssim,psnr,fid
+2026-12-29 10:52:16,CifarResNet18_cut5_V1_epoch_5c_cifar10_seed123,200,93.06,MIA,conv_normN0C16,L0,123,1,0,50,Adam,0.001,MSE,0.001515,0.948931,28.5097,12.4083
